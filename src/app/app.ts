@@ -9,4 +9,15 @@ import { Component, signal } from '@angular/core';
 })
 export class App {
 name = "shubham";
+
+handleClick = () => {
+  let abc =  'Hii shubham';
+  console.log("button clicked", abc)
+  this.newFunctionn();
+}
+
+newFunctionn = () => {
+   console.log("hello world")
+}
+
 }
