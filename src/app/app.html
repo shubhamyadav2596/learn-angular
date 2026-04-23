@@ -1,6 +1,13 @@
 
 
-<!-- <app-login></app-login> -->
+<button (click)="handleClick()">clicked</button>
 
-<app-events></app-events>
+<input placeholder="type something" (input)="onTyping($event)">
+
+<input (keyup)="onKeyUp($event)" (blur)="onBlur()" (focus)="onFocus()">
+
+
+<div (mouseover)="onmouseHover()" (mouseleave)="onLeave()" class="mouse-hover">
+    hover text
+</div>
 
