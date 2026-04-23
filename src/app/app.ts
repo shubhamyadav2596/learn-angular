@@ -1,12 +1,23 @@
 import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { Events } from './events/events';
+// import { Login } from './login/login';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: [Events],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
 export class App {
-  protected readonly title = signal('angular-tutorial');
+
+  name = 'Angular Tutorial';
+  count= 0;
+  price= 199.50;
+  isAdmin= true;
+  getuser(){
+    return 'Shubham';
+  }
+  address = signal("gaya nagar durg cg")
+
+
 }

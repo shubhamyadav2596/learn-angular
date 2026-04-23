@@ -1,0 +1,25 @@
+<h1>Events</h1>
+
+<div class="container">
+    <div class="box">
+        <button  (click)="decrements()">Decrement</button>
+        <!-- <input [value]="count" readonly /> -->
+         <h2>{{count()}}</h2>
+        <button (click)="increments()">Increment</button>
+    </div>
+    
+    <button style="margin: auto; width: auto;" (click)="reset()">Reset</button>
+</div>
+
+<button (click)="showEvents($event)">Events</button>
+
+<div>
+    <input (input)="updateUser($event.target.value)" />
+    <p>{{username}}</p>
+</div>
+
+
+<form (submit)="handlesubmit($event)">
+    <input type="text" placeholder="enter username">
+    <button>submit</button>
+</form>
