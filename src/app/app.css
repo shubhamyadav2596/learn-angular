@@ -1,0 +1,30 @@
+.container {
+    width: 60%;
+    margin: auto;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    padding: 10px;
+    border-radius: 5px;
+    box-shadow: 0 0 4px 4px #cccccc7a;
+}
+
+.box {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+}
+
+.box button {
+    background-color: rgb(60, 127, 253);
+    padding: 4px 8px;
+    border-radius: 5px;
+    color: rgb(255, 255, 255);
+    text-align: center;
+    border: none;
+}
+
+button.reset {
+    background-color: red !important;
+}
