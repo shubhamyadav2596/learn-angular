@@ -9,6 +9,16 @@ import { Component, signal } from '@angular/core';
 })
 export class App {
 
+name : string = "";
+city : string = "";
+email: string = "";
 
+inputValue = (e : string) => {
+  this.name = e;
+}
+
+getEmail = (value: string) => {
+this.email = value;
+}
 
 }

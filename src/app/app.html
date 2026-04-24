@@ -1,6 +1,18 @@
 
+<!-- Get/Set value using function + event -->
+<input type="text" placeholder="enter your name" (input)="inputValue($event.target.value)">
 
-<!-- <app-login></app-login> -->
+<p>Your Name: {{name}}</p>
 
-<app-events></app-events>
 
+
+<!-- Get alue using $event (event object)  -->
+<input type="text" placeholder="enter your city" (input)="city = $event.target.value">
+<p>your city: {{city}}</p>
+
+
+
+<!-- Get value using template reference variables (#ref) -->
+<input #userInput type="text" placeholder="enter your email" >
+<button (click)="getEmail(userInput.value)">get email</button>
+<p>Your Email: {{email}}</p>
