@@ -1,6 +1,28 @@
+<!-- @for (item of items; track $index) {
+    <p>{{$index+1}}. {{item}}</p>
+} -->
+
+<!-- @for (u of users; track $index) {
+     <h1>{{u.name}}</h1>
+     <h3>{{u.email}}</h3>
+} -->
 
 
-<!-- <app-login></app-login> -->
+<!-- @for (fruit of items; track $index; let i = $index) {
+    <h2>{{fruit}}</h2>
+    <button (click)="removeItem(i)">Delete</button>
+} -->
 
-<app-events></app-events>
 
+<ul>
+    @for (num of numbers; track $index) {
+    <li>
+        {{num}} is
+        @if (num %2 == 0){
+            <strong>even</strong>
+        } @else {
+            <strong>Odd</strong>
+        }
+    </li>
+    }
+</ul>
