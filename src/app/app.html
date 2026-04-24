@@ -1,6 +1,56 @@
+<!-- @switch (value) {
+@case ('home') {
+<p>Home Page</p>
+}
+@case ('about') {
+<p>about page</p>
+}
+@case ('contact') {
+<p>contact page</p>
+}
+@default {
+<p>page not found</p>
+}
+} -->
 
 
-<!-- <app-login></app-login> -->
 
-<app-events></app-events>
+<!-- <button (click)="tab='home'">Home</button>
+<button (click)="tab='contact'">Contact</button>
+<button (click)="tab='about'">About</button>
 
+@switch (tab) {
+    @case ('home') {
+        <p>HomePage</p>
+    }
+    @case ('contact') {
+        <p>contact page</p>
+    }
+    @case ('about') {
+        <p>about page</p>
+    }
+    @default {
+        <p>page not found</p>
+    }
+} -->
+
+
+
+<input (input)="updateCategories($event.target.value)" placeholder="enter the categories">
+
+
+@switch (categories) {
+    @case ('fruit') {
+        <p>fruit categories</p>
+    }
+    @case ('veg') {
+        <p>veg categories</p>
+    }
+    @case ('non-veg') {
+        <p>non veg categories</p>
+
+    }
+    @default {
+        <p>categories not found</p>
+    }
+}
