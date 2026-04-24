@@ -1,6 +1,48 @@
+<!-- <button (click)="toggleBox()">show box</button>
 
 
-<!-- <app-login></app-login> -->
+@if (showbox) {
+    <h1>shubham</h1>
+} -->
 
-<app-events></app-events>
 
+
+<!-- <input (input)="updateAge($event.target.value)" placeholder="enter your age" />
+
+@if(age >= 18) {
+    <h2>Adult</h2>
+} @else {
+    <h2>Minor</h2>
+} -->
+
+
+
+
+
+<!-- @if (status === 'Processing') {
+    <h3>Ordeer is Processing</h3>
+} @else if(status === 'Pending'){
+    <h3>order is pending</h3>
+} @else if (status === 'shipping'){
+    <h3>order is shipping</h3>
+} @else {
+    <h2>unknown status</h2>
+} -->
+
+
+
+
+<button (click)="section='home'">Home</button>
+<button (click)="section='profile'">Profile</button>
+<button (click)="section='setting'">Settings</button>
+
+
+@if(section === 'home') {
+    <h2>Home section</h2>
+} @else if (section === 'profile') {
+    <h2>Profile section</h2>
+} @else if (section === 'setting') {
+    <h2>Adjust the setting</h2>
+} @else {
+    <h1>Section Not Found</h1>
+}
