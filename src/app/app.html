@@ -1,6 +1,14 @@
 
+<!-- 
+<input type="text" [value]="user().name" (input)="updateName($event.target.value)">
+<p>{{user().name}}</p> -->
 
-<!-- <app-login></app-login> -->
 
-<app-events></app-events>
+<input [value]="user().name" (input)="updateName($event.target.value)">
+<br><br>
+<p>{{user().name}}</p>
 
+<hr>
+
+<p>{{user().age}}</p>
+<button (click)="updateAge()">Update Age</button>
