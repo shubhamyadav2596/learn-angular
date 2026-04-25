@@ -1,6 +1,17 @@
+<P>{{uname | lowercase}}</P>
+<P>{{lname | uppercase}}</P>
 
 
-<!-- <app-login></app-login> -->
+<p>today date: {{today | date: 'short'}}</p>
+<p>today date: {{today | date: 'fullDate'}}</p>
+<p>today date: {{today | date: 'dd/mm/yyyy'}}</p>
 
-<app-events></app-events>
 
+<p>INR: {{amount | currency: 'INR'}}</p>
+<p>USD: {{amount | currency: 'USD'}}</p>
+<p>Custom: {{amount | currency: 'INR': 'symbol': '1.0-0'}}</p>
+
+
+<p> {{per | percent}} </p>
+
+<p>{{user | json}}</p>
