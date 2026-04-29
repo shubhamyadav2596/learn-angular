@@ -1,6 +1,20 @@
+<h1>To-Do App</h1>
 
 
-<!-- <app-login></app-login> -->
+<input type="text" [value]="newTodo()" (input)="newTodo.set($event.target.value)" placeholder="Add a new task" />
+<button (click)="addTodo()">Add</button>
 
-<app-events></app-events>
+<br>
+<hr>
+<br>
 
+<ul>
+    <li>
+        @for (item of todos(); track $index) {
+            <span>{{$index +1}}. </span>
+            <span>{{item.text}}</span>
+            <button (click)="toggleTodo($index)">{{item.done ? 'Undo' : 'Complete' }}</button>
+            <button (click)="deleteTodo($index)">Delete</button>
+        }
+    </li>
+</ul>
