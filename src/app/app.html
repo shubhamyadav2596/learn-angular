@@ -1,6 +1,30 @@
+<!-- <ul>
+    
+    @for (item of items(); track $index) {
+      <li>{{item}}</li>
+    }
+
+</ul>
+
+<button (click)="addItems('HTML')">Add Item</button> -->
 
 
-<!-- <app-login></app-login> -->
 
-<app-events></app-events>
 
+<h1>User Dashboard</h1>
+
+<button (click)="makeUser()">User</button>
+<button (click)="makeAdmin()">Admin</button>
+
+@if (role() === 'admin') {
+  <p>Welcome, Admin! You have full access.</p>
+} @else {
+  <p>Welcome, User! You have limited access.</p>
+} 
+
+<h3>Available Features</h3>
+<ul>
+  @for (feature of features(); track $index) {
+    <li>{{feature}}</li>
+  }
+</ul>
