@@ -1,6 +1,8 @@
+<p>Parent Component</p>
+
+<!-- <app-child [name]='username'></app-child> -->
+
+<app-child #child></app-child>
 
 
-<!-- <app-login></app-login> -->
-
-<app-events></app-events>
-
+<p>{{ child.message() }}</p>
