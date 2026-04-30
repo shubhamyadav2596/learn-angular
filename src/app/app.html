@@ -1,6 +1,5 @@
-
-
-<!-- <app-login></app-login> -->
-
-<app-events></app-events>
-
+<app-form-field
+  [label]="'Username'"
+   (valueChange)="onEmailChange($event)"
+  
+  [type]="'email'"></app-form-field>
