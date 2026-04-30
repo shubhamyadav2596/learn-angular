@@ -1,0 +1,9 @@
+button {
+    padding: 8px 14px;
+    background: blueviolet;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+

@@ -1,0 +1,17 @@
+.card {
+    border: 1ps solid #ffe6e6;
+    padding: 16px;
+    border-radius: 8px;
+    box-shadow: 0 2px 2px rgba(0,0,0,0.1);
+    max-width: max-content;
+}
+
+.card h3 {
+    margin-top: 0;
+    color: #ff6666;
+}
+
+.card p {
+    color: #333;
+}
+

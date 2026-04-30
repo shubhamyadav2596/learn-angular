@@ -1,6 +1,10 @@
+<!-- <app-card 
+[title]="'Angular Course'" 
+[description]="'Learn the fundamentals of Angular development.'">
+    <p>This is coming from Parent</p>
+    <button>Click Me</button>
+</app-card> -->
 
+<app-button [label]="'Click Me'" (clicked)="onSave($event)"></app-button>
 
-<!-- <app-login></app-login> -->
-
-<app-events></app-events>
-
+<p>{{message}}</p>
