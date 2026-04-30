@@ -1,6 +1,22 @@
+<!-- <h1>Counter App</h1>
+
+<p>count: <strong>{{ counterStore.count() }}</strong></p>
+
+<button (click)="counterStore.increment()">+</button>
+<button (click)="counterStore.decrement()">-</button>
+<button (click)="counterStore.reset()">Reset</button> -->
 
 
-<!-- <app-login></app-login> -->
 
-<app-events></app-events>
 
+<h2>Application</h2>
+
+@if (UserStore.user()) {
+    <p>Welcome {{ UserStore.user()!.name }}!</p>
+    @if (UserStore.isAdmin()) {
+        <p>Admin Access</p>
+    }
+    <button (click)="UserStore.logout()">Logout</button>
+} @else {
+    <button (click)="UserStore.login('John Doe', 'admin')">Login</button>
+}
