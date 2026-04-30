@@ -1,6 +1,15 @@
+<h2>Signal Reactive Form</h2>
+
+<form [formGroup]="form">
+    <input type="text" formControlName="name" placeholder="Name">
+    <br> <br>
+
+    <input type="email" formControlName="email" placeholder="Email">
+    <br><br>
+
+    <button type="submit" (click)="onSubmitForm()">Submit</button>
+</form>
 
 
-<!-- <app-login></app-login> -->
-
-<app-events></app-events>
-
+<p>User</p>
+<pre>{{ userSignal() | json }}</pre>
