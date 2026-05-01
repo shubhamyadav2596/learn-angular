@@ -1,0 +1,21 @@
+.not-found {
+    text-align: center;
+    margin-top: 50px;
+    padding: 60px;
+}
+
+.not-found h1 {
+    font-size: 80px;
+    color: #ff0000;
+}
+
+.not-found h2 {
+    font-size: 40px;
+    color: #000000;
+}
+
+.not-found p {
+    font-size: 20px;
+    color: #0012b4;
+    text-decoration: none;
+}
