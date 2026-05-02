@@ -1,6 +1,7 @@
+<h3>User List</h3>
 
-
-<!-- <app-login></app-login> -->
-
-<app-events></app-events>
-
+<ul>
+    @for (user of users(); track user.id) {
+    <li>{{user.name}} - {{user.email}}</li>
+    }
+</ul>
