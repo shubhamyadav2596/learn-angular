@@ -1,6 +1,10 @@
+<h3>LoginForm based on Signal</h3>
 
+<input type="email" placeholder="Email" [formField]="loginForm.email">
+<input type="password" placeholder="Password" [formField]="loginForm.password">
 
-<!-- <app-login></app-login> -->
+<button (click)="onSubmitForm()">Submit</button>
 
-<app-events></app-events>
-
+<pre>
+    {{loginModel() | json}}
+</pre>
