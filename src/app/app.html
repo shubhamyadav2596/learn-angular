@@ -1,6 +1,16 @@
+<!-- <app-child></app-child> -->
 
 
-<!-- <app-login></app-login> -->
+<h2>lifecycle Methods</h2>
 
-<app-events></app-events>
+<button (click)="changeTitle()">Change Input</button>
+
+<button (click)="toggle()">Toggle Component</button>
+
+@if (show()) {
+       <app-child [title]="title()"></app-child>
+}
+
+
+
 
