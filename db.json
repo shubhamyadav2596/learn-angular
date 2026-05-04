@@ -1,0 +1,32 @@
+{
+  "users": [
+    {
+      "name": "Amit",
+      "email": "amit@gmail.com",
+      "isActive": false,
+      "id": "ZLgR0a1CFRk",
+      "status": true
+    },
+    {
+      "name": "gopal",
+      "email": "Gopi@gmail.com",
+      "isActive": true,
+      "id": "nvnLFl3WUsM",
+      "status": false
+    },
+    {
+      "name": "sumit kumar",
+      "email": "sumit@gmail.com",
+      "isActive": false,
+      "id": "nIfuGStBzkI"
+    },
+    {
+      "name": "munna",
+      "email": "munna@gmail.com",
+      "isActive": false,
+      "id": "9ClusQoY064",
+      "status": true
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
